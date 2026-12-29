@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ar.migue.chargerboot'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ar.migue.chargerboot'
+        minSdk 26
+        targetSdk 30
+        versionCode 110
+        versionName '1.1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

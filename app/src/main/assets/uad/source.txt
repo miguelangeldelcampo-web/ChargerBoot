@@ -1,0 +1,5 @@
+Universal Android Debloater Next Generation
+https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation
+Source: resources/assets/uad_lists.json (branch main)
+Retrieved 2026-12-29; verified Git blob SHA-1 8a0924f6a69abcdac710e8c0264e158746799a83
+Unmodified source catalog, 5425 entries. GPL-3.0; see LICENSE.

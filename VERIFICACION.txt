@@ -1,0 +1,122 @@
+CHARGER BOOT 1.1.0 — VERIFICACIÓN
+
+Control.sh (16 pruebas simuladas, incluida la corrección /dev/root):
+test_collision (__main__.ControlTest.test_collision) ... ok
+test_erofs (__main__.ControlTest.test_erofs) ... ok
+test_existing_rw_mode_preserved (__main__.ControlTest.test_existing_rw_mode_preserved) ... ok
+test_final_label_rolls_back (__main__.ControlTest.test_final_label_rolls_back) ... ok
+test_install_and_restore (__main__.ControlTest.test_install_and_restore) ... ok
+test_label_fail (__main__.ControlTest.test_label_fail) ... ok
+test_missing_transition (__main__.ControlTest.test_missing_transition) ... ok
+test_native_disabled (__main__.ControlTest.test_native_disabled) ... ok
+test_other_namespace (__main__.ControlTest.test_other_namespace) ... ok
+test_read_only_diagnostic (__main__.ControlTest.test_read_only_diagnostic) ... ok
+test_remount_failure (__main__.ControlTest.test_remount_failure) ... ok
+test_root_denied (__main__.ControlTest.test_root_denied) ... ok
+test_samsung_a10_dev_root_alias (__main__.ControlTest.test_samsung_a10_dev_root_alias) ... ok
+test_verity_enforcing (__main__.ControlTest.test_verity_enforcing) ... ok
+test_wrong_model (__main__.ControlTest.test_wrong_model) ... ok
+test_wrong_sdk (__main__.ControlTest.test_wrong_sdk) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.120s
+
+OK
+
+Debloat.sh (20 pruebas simuladas de gestor de paquetes):
+test_active_home_protected (__main__.DebloatTest.test_active_home_protected) ... ok
+test_already_restored (__main__.DebloatTest.test_already_restored) ... ok
+test_default_state_reversible (__main__.DebloatTest.test_default_state_reversible) ... ok
+test_device_policy_protected (__main__.DebloatTest.test_device_policy_protected) ... ok
+test_dialer_protected (__main__.DebloatTest.test_dialer_protected) ... ok
+test_explicit_enabled_restored (__main__.DebloatTest.test_explicit_enabled_restored) ... ok
+test_injection_rejected (__main__.DebloatTest.test_injection_rejected) ... ok
+test_keyboard_protected (__main__.DebloatTest.test_keyboard_protected) ... ok
+test_non_system_package (__main__.DebloatTest.test_non_system_package) ... ok
+test_persistent_protected (__main__.DebloatTest.test_persistent_protected) ... ok
+test_pm_failure (__main__.DebloatTest.test_pm_failure) ... ok
+test_prior_state_mismatch (__main__.DebloatTest.test_prior_state_mismatch) ... ok
+test_restore_conflict (__main__.DebloatTest.test_restore_conflict) ... ok
+test_root_denied (__main__.DebloatTest.test_root_denied) ... ok
+test_scan (__main__.DebloatTest.test_scan) ... ok
+test_sms_protected (__main__.DebloatTest.test_sms_protected) ... ok
+test_system_uid_protected (__main__.DebloatTest.test_system_uid_protected) ... ok
+test_systemui_protected (__main__.DebloatTest.test_systemui_protected) ... ok
+test_unknown_roles (__main__.DebloatTest.test_unknown_roles) ... ok
+test_wrong_user (__main__.DebloatTest.test_wrong_user) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 5.709s
+
+OK
+
+Parser catálogo UAD (12 pruebas de JVM):
+PASS Exact verified snapshot size
+PASS 3016 recommended records
+PASS Unsafe system library is not recommended
+PASS Shell-safe package validation
+PASS Reject truncated catalog
+PASS Reject incomplete JSON
+PASS Reject oversized payload
+PASS Reject injection in catalog keys
+PASS Reject incomplete record
+PASS New risk categories are read-only
+PASS Forward and reverse active dependent protection
+PASS Inactive dependents do not block
+Passed 12 catalog tests
+
+Compilación, alineación y firma APK:
+----------
+1. WARNING in /workspace/scratch/cc6f14ddc062/ChargerBoot/app/src/main/java/ar/migue/chargerboot/DebloatActivity.java (at line 300)
+	@Override public void onBackPressed(){if(busy){Toast.makeText(this,"Esperá a que termine la operación.",Toast.LENGTH_SHORT).show();return;}super.onBackPressed();}
+	                                                                                                                                                 ^^^^^^^^^^^^^^^
+The method onBackPressed() from the type Activity is deprecated
+----------
+1 problem (1 warning)
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Charger Boot, O=Migue, C=AR
+Signer #1 certificate SHA-256 digest: 531ac0024914c7d6a14265d64af9ca7e62ad39a9caafab8b981561c6710ea03b
+Signer #1 certificate SHA-1 digest: a6faef9f32beb9fe99882952bdfc5ab92cbd3f0d
+Signer #1 certificate MD5 digest: 66d03acae48c96b4d5b3a1a0e8a5ee72
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b0a8fa5f29ccacd72e6cb7694cee89ec831042b07abf2fcb43dbf1615a64ef3
+Signer #1 public key SHA-1 digest: 917be684c164a57b3ef46c34b08a3648f88be554
+Signer #1 public key MD5 digest: 69c6d9b4b2d524b844e4156a73e19828
+
+Certificado idéntico a v1.0.0: Signer #1 certificate SHA-256 digest: 531ac0024914c7d6a14265d64af9ca7e62ad39a9caafab8b981561c6710ea03b
+
+package: name='ar.migue.chargerboot' versionCode='110' versionName='1.1.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'26'
+targetSdkVersion:'30'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='android.permission.QUERY_ALL_PACKAGES'
+application-label:'Charger Boot'
+application-icon-160:'res/drawable/ic_launcher.xml'
+application: label='Charger Boot' icon='res/drawable/ic_launcher.xml'
+launchable-activity: name='ar.migue.chargerboot.MainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-activities
+other-services
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160'
+
+c5a8358e0a8c2d8a01eaacdd563428d8807dedbcc447837303833aa154bf005a  deliverables/ChargerBoot_v1.1.0.apk
+
+Verificación del catálogo incluido: 5425 paquetes, Git blob 8a0924f6a69abcdac710e8c0264e158746799a83; contenido idéntico al verificado a través de GitHub.
+
+NO VERIFICADO en dispositivo: remount real, ejecución de init en LPM, arranque físico, escritura real del gestor de paquetes, UI en teléfono o periodicidad real de JobScheduler. La versión 1.1.0 corrige la validación del alias de montaje /dev/root.
